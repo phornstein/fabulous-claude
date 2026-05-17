@@ -3,15 +3,25 @@
 // Invoked by /fabulous-claude:list-themes slash command.
 'use strict';
 
-const { readFileSync, existsSync } = require('fs');
+const { readFileSync, existsSync, readdirSync } = require('fs');
 const { join } = require('path');
 const { homedir } = require('os');
 
 const PLUGIN_NAME = 'fabulous-claude';
-const BUNDLED_THEMES = ['cooking', 'space', 'fantasy'];
 
-function log(msg) { process.stdout.write('[' + PLUGIN_NAME + '] ' + msg + '\n'); }
 function err(msg) { process.stderr.write('[' + PLUGIN_NAME + '] ERROR: ' + msg + '\n'); }
+
+function getBundledThemes() {
+  const themesDir = join(__dirname, '..', 'themes');
+  try {
+    return readdirSync(themesDir)
+      .filter(f => f.endsWith('.json'))
+      .map(f => f.slice(0, -5))
+      .sort();
+  } catch (e) {
+    return [];
+  }
+}
 
 function getClaudeConfigDir() {
   return process.env.CLAUDE_CONFIG_DIR || join(homedir(), '.claude');
@@ -32,9 +42,10 @@ function readConfig() {
 function main() {
   const config = readConfig();
   const themes = [];
+  const bundledThemes = getBundledThemes();
 
   // Bundled themes — read verb count from theme JSON files
-  for (const name of BUNDLED_THEMES) {
+  for (const name of bundledThemes) {
     const themePath = join(__dirname, '..', 'themes', name + '.json');
     let verbCount = 0;
     if (existsSync(themePath)) {

@@ -3,13 +3,24 @@
 // Invoked by Phase 3 slash commands: node scripts/set-theme.js <theme-name>
 'use strict';
 
-const { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync, unlinkSync } = require('fs');
+const { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, renameSync, unlinkSync } = require('fs');
 const { join, dirname } = require('path');
 const { homedir } = require('os');
 const { randomBytes } = require('crypto');
 
 const PLUGIN_NAME = 'fabulous-claude';
-const BUNDLED_THEMES = ['cooking', 'space', 'fantasy'];
+
+function getBundledThemes() {
+  const themesDir = join(__dirname, '..', 'themes');
+  try {
+    return readdirSync(themesDir)
+      .filter(f => f.endsWith('.json'))
+      .map(f => f.slice(0, -5))
+      .sort();
+  } catch (e) {
+    return [];
+  }
+}
 
 function log(msg) { process.stdout.write('[' + PLUGIN_NAME + '] ' + msg + '\n'); }
 function err(msg) { process.stderr.write('[' + PLUGIN_NAME + '] ERROR: ' + msg + '\n'); }
@@ -79,7 +90,7 @@ function readConfig() {
 }
 
 function listAvailableThemes(config) {
-  return [...BUNDLED_THEMES, ...Object.keys(config.customThemes || {})];
+  return [...getBundledThemes(), ...Object.keys(config.customThemes || {})];
 }
 
 function main() {

@@ -12,7 +12,7 @@ If no theme name was provided (empty $ARGUMENTS):
 - Do not run the script
 
 Otherwise, run:
-!`node ${CLAUDE_PLUGIN_ROOT}/scripts/set-theme.js $ARGUMENTS`
+!`node ${CLAUDE_PLUGIN_ROOT}/scripts/set-theme.js "$ARGUMENTS"`
 
 If the script exited successfully:
 - Tell the user: "Theme switched to '$ARGUMENTS'. Start a new Claude Code session to see your new spinner words."
