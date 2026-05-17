@@ -16,6 +16,7 @@
   },
   "files": [
     ".claude-plugin/",
+    "commands/",
     "themes/",
     "scripts/",
     "README.md"
