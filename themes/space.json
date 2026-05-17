@@ -1,0 +1,20 @@
+{
+  "name": "space",
+  "verbs": [
+    "scanning",
+    "calculating",
+    "triangulating",
+    "navigating",
+    "boosting",
+    "docking",
+    "launching",
+    "orbiting",
+    "transmitting",
+    "decrypting",
+    "calibrating",
+    "propelling",
+    "targeting",
+    "hyperdriving",
+    "beaming"
+  ]
+}
