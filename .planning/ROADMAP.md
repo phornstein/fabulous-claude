@@ -43,7 +43,11 @@ Plans:
   2. ~/.claude/fabulous-claude/config.json is created on first install and tracks the active theme name
   3. User can add a custom theme to config.json and it is recognized alongside bundled themes
   4. Running set-theme.js with any valid theme name patches spinnerVerbs with that theme's word list
-**Plans**: TBD
+**Plans**: 2 plans in 2 waves
+
+Plans:
+- [ ] 02-01-PLAN.md — Create themes/space.json and themes/fantasy.json with verb review checkpoint (Wave 1)
+- [ ] 02-02-PLAN.md — Create scripts/set-theme.js and update scripts/postinstall.js for config-aware theme resolution (Wave 2)
 
 ### Phase 3: Slash Commands
 **Goal**: Users can switch themes and list available themes from within a Claude Code session via slash commands, without manually editing any file
@@ -74,6 +78,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Scaffold + Postinstall | 2/2 | Complete | 2026-05-17 |
-| 2. Bundled Themes + Config | 0/? | Not started | - |
+| 2. Bundled Themes + Config | 0/2 | Not started | - |
 | 3. Slash Commands | 0/? | Not started | - |
 | 4. Polish + Publish | 0/? | Not started | - |
