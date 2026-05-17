@@ -2,7 +2,7 @@
 phase: 01-scaffold-postinstall
 plan: "02"
 subsystem: postinstall-script
-status: checkpoint
+status: complete
 tags: [postinstall, settings-json, atomic-write, spinnerVerbs, npm]
 dependency_graph:
   requires: [package-json, plugin-manifest, cooking-theme-data]
@@ -27,16 +27,17 @@ decisions:
 metrics:
   duration: "~3m 13s"
   completed: "2026-05-17T21:13:03Z"
-  tasks_completed: 2
+  tasks_completed: 3
   tasks_total: 3
   checkpoint_at: 3
+  checkpoint_approved: "2026-05-17"
 ---
 
 # Phase 01 Plan 02: Postinstall Script Summary
 
 Postinstall script that atomically patches `~/.claude/settings.json` with cooking theme `spinnerVerbs` on `npm install`, using non-destructive merge and atomic write via temp-file rename — verified idempotent across two install runs.
 
-## Status: CHECKPOINT (awaiting human verification in new Claude Code session)
+## Status: COMPLETE ✓ (checkpoint approved — cooking verbs confirmed in new session)
 
 Tasks 1 and 2 are complete and committed. Task 3 is a human-verify checkpoint requiring the user to open a new Claude Code session and confirm cooking verbs appear in the spinner.
 
@@ -62,7 +63,7 @@ Tasks 1 and 2 are complete and committed. Task 3 is a human-verify checkpoint re
 |------|-------------|--------|-------|
 | 1 | Implement scripts/postinstall.js | a6e4cb7 | scripts/postinstall.js |
 | 2 | npm install verification (package-lock.json) | 845111d | package-lock.json |
-| 3 | checkpoint:human-verify | (pending) | — |
+| 3 | checkpoint:human-verify (approved) | — | Cooking verbs confirmed in new session |
 
 ## Verification Results (Tasks 1 & 2)
 
@@ -83,11 +84,11 @@ Tasks 1 and 2 are complete and committed. Task 3 is a human-verify checkpoint re
 - `~/.claude/fabulous-claude/config.json` exists with `{ "active": "cooking" }`
 - Second npm install: same 14 verbs, no duplicate spinnerVerbs key, config file NOT re-created (idempotency confirmed)
 
-## Checkpoint Required: Task 3
+## Checkpoint Result: Task 3 ✓ APPROVED
 
-**What to verify:** Open a NEW Claude Code terminal session and observe the spinner during a response. Expected: cooking verbs (braising, simmering, whisking, folding, etc.) visible in the thinking spinner.
+**Confirmed:** User opened a new Claude Code terminal session and observed cooking verbs (braising, simmering, etc.) in the thinking spinner.
 
-**This checkpoint answers RESEARCH.md open question #1:** Does spinnerVerbs take effect immediately or requires a new session?
+**RESEARCH.md open question #1 answered:** `spinnerVerbs` takes effect in new sessions (not immediately in the current session). Users must start a new Claude Code terminal after npm install to see their custom words.
 
 ## Deviations from Plan
 
