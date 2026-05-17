@@ -68,8 +68,8 @@
 | THEME-03 | Phase 2 — Bundled Themes + Config | Pending |
 | CUSTOM-01 | Phase 2 — Bundled Themes + Config | Pending |
 | CUSTOM-02 | Phase 2 — Bundled Themes + Config | Pending |
-| SWITCH-01 | Phase 3 — Slash Commands | Pending |
-| SWITCH-02 | Phase 3 — Slash Commands | Pending |
+| SWITCH-01 | Phase 3 — Slash Commands | Complete |
+| SWITCH-02 | Phase 3 — Slash Commands | Complete |
 | DIST-01 | Phase 4 — Polish + Publish | Pending |
 | DIST-02 | Phase 4 — Polish + Publish | Pending |
 | DOCS-01 | Phase 4 — Polish + Publish | Pending |

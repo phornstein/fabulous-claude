@@ -18,11 +18,12 @@ Users see their own words — not Claude's defaults — while waiting for a resp
 - [x] Support user-defined custom themes with arbitrary word lists via `config.customThemes` in `~/.claude/fabulous-claude/config.json` — validated in Phase 2
 - [x] `set-theme.js` switches active theme end-to-end (settings.json + config.active) — validated in Phase 2
 - [x] Active theme persists across `npm install` (idempotency gap closed in Phase 2) — validated in Phase 2
+- [x] `/fabulous-claude:set-theme <name>` slash command switches active theme — validated in Phase 3
+- [x] `/fabulous-claude:list-themes` slash command lists all themes with active marker — validated in Phase 3
+- [x] Themes discovered dynamically from `themes/` directory — no hardcoded list — validated in Phase 3
 
 ### Active
 
-- [ ] Theme switching via a Claude Code slash command (`/fabulous-claude:set-theme <name>`)
-- [ ] List themes via slash command (`/fabulous-claude:list-themes`)
 - [ ] npm-publishable package with one-command install
 - [ ] Clear README with installation, configuration, and usage instructions
 
@@ -73,4 +74,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-05-17 after Phase 2 completion*
+*Last updated: 2026-05-17 after Phase 3 completion*
