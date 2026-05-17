@@ -10,9 +10,9 @@ See: .planning/PROJECT.md (updated 2026-05-17)
 ## Current Position
 
 Phase: 2 of 4 (Bundled Themes + Config)
-Plan: 0 of ? in current phase
-Status: Ready to plan
-Last activity: 2026-05-17 — Phase 1 complete. postinstall.js works, cooking verbs confirmed. Advancing to Phase 2.
+Plan: 0 of 2 in current phase
+Status: Ready to execute
+Last activity: 2026-05-17 — Phase 2 planned. 2 plans in 2 waves. Wave 1: theme data files (space.json, fantasy.json) with human verb-review checkpoint. Wave 2: set-theme.js + postinstall.js idempotency fix.
 
 Progress: [██░░░░░░░░] 25%
 

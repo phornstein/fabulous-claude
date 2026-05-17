@@ -46,8 +46,16 @@ Plans:
 **Plans**: 2 plans in 2 waves
 
 Plans:
+
+**Wave 1**
 - [ ] 02-01-PLAN.md — Create themes/space.json and themes/fantasy.json with verb review checkpoint (Wave 1)
+
+**Wave 2** *(blocked on Wave 1 completion)*
 - [ ] 02-02-PLAN.md — Create scripts/set-theme.js and update scripts/postinstall.js for config-aware theme resolution (Wave 2)
+
+Cross-cutting constraints:
+- All scripts must remain plain CommonJS — no TypeScript, no build step
+- settings.json writes must be non-destructive (preserve statusLine and all other keys)
 
 ### Phase 3: Slash Commands
 **Goal**: Users can switch themes and list available themes from within a Claude Code session via slash commands, without manually editing any file

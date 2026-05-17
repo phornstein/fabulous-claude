@@ -680,22 +680,25 @@ node -e "const s = require(require('os').homedir() + '/.claude/settings.json'); 
 
 ---
 
-## Open Questions
+## Open Questions (RESOLVED)
 
 1. **Verb list review: are the proposed space.json and fantasy.json words right?**
    - What we know: Requirements say "~15 words" for each. Space examples: "calculating trajectory, scanning, engaging warp." Fantasy examples: "consulting the oracle, casting runes, divining."
    - What's unclear: User preference. The proposed lists are generic but may not match the user's vision.
    - Recommendation: Include a checkpoint task in the plan for user review of the word lists before committing the data files. This is a content decision, not a technical one.
+   - **RESOLVED:** 02-01-PLAN.md Task 3 is a `checkpoint:human-verify` gate that pauses execution for user review and approval of space.json and fantasy.json verb lists before they are locked in.
 
 2. **Should the postinstall.js update be a minimal diff or a refactor?**
    - What we know: The existing postinstall.js is 134 lines and works correctly for Phase 1 goals. Phase 2 adds ~15 lines to read config before theme resolution.
    - What's unclear: Whether to also add `resolveTheme()` as a named function to postinstall.js, or keep the inline `loadThemeVerbs()` and add a small wrapper.
    - Recommendation: Minimal diff. Add `resolveTheme()` to postinstall.js (same implementation as set-theme.js) and update `main()` to call it. Avoids a shared lib file and keeps changes localized.
+   - **RESOLVED:** 02-02-PLAN.md Task 2 uses the minimal diff approach — only `resolveTheme()` is added and `main()` is updated to call it. No refactor.
 
 3. **Can a user switch to a custom theme before postinstall has been run again?**
    - What we know: set-theme.js writes directly to settings.json and config.json. postinstall is only invoked by `npm install`. A user can run set-theme.js manually at any time.
    - What's unclear: Whether Phase 3 SKILL.md will invoke set-theme.js directly or replicate its logic. This affects whether set-theme.js needs to be entirely self-contained.
    - Recommendation: set-theme.js should be fully self-contained (no shared dependencies) so Phase 3 can call it as `node path/to/set-theme.js <name>` without any setup.
+   - **RESOLVED:** 02-02-PLAN.md Task 1 designs set-theme.js as fully self-contained (no shared lib, no external deps beyond built-in node: modules). Phase 3 will invoke it as `node scripts/set-theme.js <name>`.
 
 ---
 
