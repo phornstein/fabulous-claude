@@ -32,27 +32,22 @@ function getPluginConfigPath() {
 }
 
 /**
- * Load verbs from a theme JSON file in themes/ directory.
- * Returns the array of verb strings, or null on failure.
+ * Resolve a theme name to its verbs array.
+ * Checks bundled themes (themes/ directory) first, then custom themes from config.
+ * Bundled themes take priority over custom themes with the same name.
+ * Returns the verbs array, or null if not found.
  */
-function loadThemeVerbs(themeName) {
+function resolveTheme(themeName, config) {
   const themePath = join(__dirname, '..', 'themes', themeName + '.json');
-  if (!existsSync(themePath)) {
-    err('Theme file not found: ' + themePath);
-    return null;
+  if (existsSync(themePath)) {
+    try {
+      const data = JSON.parse(readFileSync(themePath, 'utf8'));
+      if (Array.isArray(data.verbs) && data.verbs.length > 0) return data.verbs;
+    } catch (e) {}
   }
-  let data;
-  try {
-    data = JSON.parse(readFileSync(themePath, 'utf8'));
-  } catch (e) {
-    err('Failed to parse theme file: ' + e.message);
-    return null;
-  }
-  if (!Array.isArray(data.verbs) || data.verbs.length === 0) {
-    err('Theme "' + themeName + '" has no verbs.');
-    return null;
-  }
-  return data.verbs;
+  const custom = (config.customThemes || {})[themeName];
+  if (custom && Array.isArray(custom.verbs) && custom.verbs.length > 0) return custom.verbs;
+  return null;
 }
 
 /**
@@ -114,15 +109,27 @@ function ensurePluginConfig() {
 }
 
 function main() {
-  const verbs = loadThemeVerbs(DEFAULT_THEME);
+  // Determine which theme to activate: read config if it exists, else use default.
+  const configPath = getPluginConfigPath();
+  let config = { active: DEFAULT_THEME };
+  if (existsSync(configPath)) {
+    try {
+      const parsed = JSON.parse(readFileSync(configPath, 'utf8'));
+      if (parsed && parsed.active) config = parsed;
+    } catch (e) {
+      log('Could not read config.json, using default theme: ' + DEFAULT_THEME);
+    }
+  }
+
+  const verbs = resolveTheme(config.active, config);
   if (!Array.isArray(verbs) || verbs.length === 0) {
-    err('Postinstall aborted — could not load theme verbs.');
+    err('Postinstall aborted — could not load theme "' + config.active + '".');
     process.exit(1);
   }
 
   try {
     patchSettings(verbs);
-    log('spinnerVerbs written to settings.json (' + verbs.length + ' cooking verbs)');
+    log('spinnerVerbs written (' + verbs.length + ' ' + config.active + ' verbs)');
     ensurePluginConfig();
     log('Start a new Claude Code terminal session to see your new spinner words.');
   } catch (e) {
