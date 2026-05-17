@@ -12,7 +12,7 @@ Four phases deliver a working npm-publishable Claude Code plugin. Phase 1 proves
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Scaffold + Postinstall** - Prove spinnerVerbs writes end-to-end on npm install
+- [x] **Phase 1: Scaffold + Postinstall** - Prove spinnerVerbs writes end-to-end on npm install
 - [ ] **Phase 2: Bundled Themes + Config** - Ship all three word lists and active-theme persistence
 - [ ] **Phase 3: Slash Commands** - /set-theme and /list-themes via SKILL.md
 - [ ] **Phase 4: Polish + Publish** - README demo, npm pack verification, plugin manifest, npm publish
@@ -28,7 +28,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. After install, ~/.claude/settings.json contains a `spinnerVerbs` block with the cooking theme verbs
   3. Unrelated keys in ~/.claude/settings.json are untouched (non-destructive merge verified)
   4. Subsequent installs are idempotent — re-running postinstall does not corrupt settings
-**Plans**: TBD
+**Plans**: 2 plans in 2 waves
+
+Plans:
+- [x] 01-01-PLAN.md — Create package.json, plugin manifest, cooking theme data (Wave 1)
+- [x] 01-02-PLAN.md — Implement postinstall script and verify delivery mechanism (Wave 2)
 
 ### Phase 2: Bundled Themes + Config
 **Goal**: All three bundled themes exist as data files, custom themes are supported via config, and the active theme persists across sessions
@@ -69,7 +73,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Scaffold + Postinstall | 0/? | Not started | - |
+| 1. Scaffold + Postinstall | 2/2 | PLANNED | 2026-05-17 |
 | 2. Bundled Themes + Config | 0/? | Not started | - |
 | 3. Slash Commands | 0/? | Not started | - |
 | 4. Polish + Publish | 0/? | Not started | - |
