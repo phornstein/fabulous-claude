@@ -65,7 +65,10 @@ Cross-cutting constraints:
   1. Typing `/fabulous-claude:set-theme cooking` in Claude Code patches spinnerVerbs to the cooking word list and confirms success
   2. Typing `/fabulous-claude:set-theme <invalid-name>` returns a helpful error listing valid theme names instead of crashing
   3. Typing `/fabulous-claude:list-themes` shows all bundled themes plus any custom themes, with the active theme marked
-**Plans**: TBD
+**Plans**: 1 plan in 1 wave
+
+Plans:
+- [ ] 03-01-PLAN.md — Create commands/set-theme.md, commands/list-themes.md, scripts/list-themes.js; update package.json files array (Wave 1)
 
 ### Phase 4: Polish + Publish
 **Goal**: The package is published to npm, installable as a Claude Code plugin, and documented well enough that setup takes under 5 minutes
@@ -87,5 +90,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 |-------|----------------|--------|-----------|
 | 1. Scaffold + Postinstall | 2/2 | Complete | 2026-05-17 |
 | 2. Bundled Themes + Config | 2/2 | Complete | 2026-05-17 |
-| 3. Slash Commands | 0/? | Not started | - |
+| 3. Slash Commands | 0/1 | Not started | - |
 | 4. Polish + Publish | 0/? | Not started | - |
