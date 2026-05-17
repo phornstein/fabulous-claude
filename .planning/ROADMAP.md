@@ -13,7 +13,7 @@ Four phases deliver a working npm-publishable Claude Code plugin. Phase 1 proves
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Scaffold + Postinstall** - Prove spinnerVerbs writes end-to-end on npm install
-- [ ] **Phase 2: Bundled Themes + Config** - Ship all three word lists and active-theme persistence
+- [x] **Phase 2: Bundled Themes + Config** - Ship all three word lists and active-theme persistence
 - [ ] **Phase 3: Slash Commands** - /set-theme and /list-themes via SKILL.md
 - [ ] **Phase 4: Polish + Publish** - README demo, npm pack verification, plugin manifest, npm publish
 
@@ -48,10 +48,10 @@ Plans:
 Plans:
 
 **Wave 1**
-- [ ] 02-01-PLAN.md — Create themes/space.json and themes/fantasy.json with verb review checkpoint (Wave 1)
+- [x] 02-01-PLAN.md — Create themes/space.json and themes/fantasy.json with verb review checkpoint (Wave 1)
 
 **Wave 2** *(blocked on Wave 1 completion)*
-- [ ] 02-02-PLAN.md — Create scripts/set-theme.js and update scripts/postinstall.js for config-aware theme resolution (Wave 2)
+- [x] 02-02-PLAN.md — Create scripts/set-theme.js and update scripts/postinstall.js for config-aware theme resolution (Wave 2)
 
 Cross-cutting constraints:
 - All scripts must remain plain CommonJS — no TypeScript, no build step
@@ -86,6 +86,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Scaffold + Postinstall | 2/2 | Complete | 2026-05-17 |
-| 2. Bundled Themes + Config | 0/2 | Not started | - |
+| 2. Bundled Themes + Config | 2/2 | Complete | 2026-05-17 |
 | 3. Slash Commands | 0/? | Not started | - |
 | 4. Polish + Publish | 0/? | Not started | - |

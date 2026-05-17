@@ -5,21 +5,21 @@
 See: .planning/PROJECT.md (updated 2026-05-17)
 
 **Core value:** Users see their own words — not Claude's defaults — while waiting for a response.
-**Current focus:** Phase 2 — Bundled Themes + Config
+**Current focus:** Phase 3 — Slash Commands
 
 ## Current Position
 
-Phase: 2 of 4 (Bundled Themes + Config)
-Plan: 0 of 2 in current phase
-Status: Ready to execute
-Last activity: 2026-05-17 — Phase 2 planned. 2 plans in 2 waves. Wave 1: theme data files (space.json, fantasy.json) with human verb-review checkpoint. Wave 2: set-theme.js + postinstall.js idempotency fix.
+Phase: 3 of 4 (Slash Commands)
+Plan: 0 of ? in current phase
+Status: Phase 2 complete. Ready to plan Phase 3.
+Last activity: 2026-05-17 — Phase 2 complete. space.json + fantasy.json created, set-theme.js written, postinstall.js idempotency gap closed. Verification passed 7/7.
 
-Progress: [██░░░░░░░░] 25%
+Progress: [████░░░░░░] 50%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0
+- Total plans completed: 4
 - Average duration: —
 - Total execution time: —
 
@@ -27,11 +27,12 @@ Progress: [██░░░░░░░░] 25%
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 1 | 2/2 | — | — |
+| 2 | 2/2 | — | — |
 
 **Recent Trend:**
-- Last 5 plans: —
-- Trend: —
+- Last 5 plans: 02-01, 02-02
+- Trend: On track
 
 *Updated after each plan completion*
 
@@ -65,5 +66,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-05-17
-Stopped at: Phase 1 closed, advancing to Phase 2 planning.
+Stopped at: Phase 2 complete — all 2 plans executed, verified 7/7. Advancing to Phase 3 (Slash Commands).
 Resume file: None

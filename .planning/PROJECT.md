@@ -12,15 +12,17 @@ Users see their own words — not Claude's defaults — while waiting for a resp
 
 ### Validated
 
-(None yet — ship to validate)
+- [x] `spinnerVerbs` in `~/.claude/settings.json` is the delivery mechanism — validated in Phase 1
+- [x] postinstall npm script writes `spinnerVerbs` on `npm install` — validated in Phase 1
+- [x] Bundle built-in themes: cooking/culinary (14 verbs), space/sci-fi (15 verbs), fantasy/RPG (15 verbs) — validated in Phase 2
+- [x] Support user-defined custom themes with arbitrary word lists via `config.customThemes` in `~/.claude/fabulous-claude/config.json` — validated in Phase 2
+- [x] `set-theme.js` switches active theme end-to-end (settings.json + config.active) — validated in Phase 2
+- [x] Active theme persists across `npm install` (idempotency gap closed in Phase 2) — validated in Phase 2
 
 ### Active
 
-- [ ] Intercept and replace Claude Code's thinking status words with words from the active theme
-- [ ] Bundle built-in themes: cooking/culinary, space/sci-fi, fantasy/RPG
-- [ ] Support user-defined custom themes with arbitrary word lists
-- [ ] Theme configuration via a file (e.g. `~/.claude/status-themes.json` or project-level)
-- [ ] Theme switching via a Claude Code slash command (e.g. `/status-theme cooking`)
+- [ ] Theme switching via a Claude Code slash command (`/fabulous-claude:set-theme <name>`)
+- [ ] List themes via slash command (`/fabulous-claude:list-themes`)
 - [ ] npm-publishable package with one-command install
 - [ ] Clear README with installation, configuration, and usage instructions
 
@@ -49,7 +51,9 @@ Users see their own words — not Claude's defaults — while waiting for a resp
 | Themed sets over single replacement | More fun, more replayable, matches the playful spirit of the original words | — Pending |
 | Config file + slash command for switching | Config file for durable setup; slash command for quick switching mid-session | — Pending |
 | npm distribution | Broadest reach for Claude Code users; standard install path | — Pending |
-| Technical interception mechanism | Unknown — requires research into Claude Code plugin API | — Pending |
+| Technical interception mechanism | Unknown — requires research into Claude Code plugin API | RESOLVED: spinnerVerbs in settings.json |
+| Custom theme storage format | Config.json inline vs. separate files | RESOLVED: inline in config.customThemes (Phase 2) |
+| Theme resolution order | Bundled vs custom priority | RESOLVED: bundled themes take priority to prevent shadowing (Phase 2) |
 
 ## Evolution
 
@@ -69,4 +73,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-05-17 after initialization*
+*Last updated: 2026-05-17 after Phase 2 completion*
