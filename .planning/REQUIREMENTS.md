@@ -60,19 +60,19 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CORE-01 | Phase 1 | Pending |
-| CORE-02 | Phase 1 | Pending |
-| CORE-03 | Phase 1 | Pending |
-| THEME-01 | Phase 2 | Pending |
-| THEME-02 | Phase 2 | Pending |
-| THEME-03 | Phase 2 | Pending |
-| CUSTOM-01 | Phase 2 | Pending |
-| CUSTOM-02 | Phase 2 | Pending |
-| SWITCH-01 | Phase 3 | Pending |
-| SWITCH-02 | Phase 3 | Pending |
-| DIST-01 | Phase 4 | Pending |
-| DIST-02 | Phase 4 | Pending |
-| DOCS-01 | Phase 4 | Pending |
+| CORE-01 | Phase 1 — Scaffold + Postinstall | Pending |
+| CORE-02 | Phase 1 — Scaffold + Postinstall | Pending |
+| CORE-03 | Phase 1 — Scaffold + Postinstall | Pending |
+| THEME-01 | Phase 2 — Bundled Themes + Config | Pending |
+| THEME-02 | Phase 2 — Bundled Themes + Config | Pending |
+| THEME-03 | Phase 2 — Bundled Themes + Config | Pending |
+| CUSTOM-01 | Phase 2 — Bundled Themes + Config | Pending |
+| CUSTOM-02 | Phase 2 — Bundled Themes + Config | Pending |
+| SWITCH-01 | Phase 3 — Slash Commands | Pending |
+| SWITCH-02 | Phase 3 — Slash Commands | Pending |
+| DIST-01 | Phase 4 — Polish + Publish | Pending |
+| DIST-02 | Phase 4 — Polish + Publish | Pending |
+| DOCS-01 | Phase 4 — Polish + Publish | Pending |
 
 **Coverage:**
 - v1 requirements: 13 total
@@ -81,4 +81,4 @@
 
 ---
 *Requirements defined: 2026-05-17*
-*Last updated: 2026-05-17 after initial definition*
+*Last updated: 2026-05-17 after roadmap creation*
