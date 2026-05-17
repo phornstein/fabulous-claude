@@ -5,16 +5,16 @@
 See: .planning/PROJECT.md (updated 2026-05-17)
 
 **Core value:** Users see their own words — not Claude's defaults — while waiting for a response.
-**Current focus:** Phase 1 — Scaffold + Postinstall
+**Current focus:** Phase 2 — Bundled Themes + Config
 
 ## Current Position
 
-Phase: 1 of 4 (Scaffold + Postinstall)
-Plan: 1 of 2 in current phase
-Status: Executing — Wave 1 complete, Wave 2 in progress
-Last activity: 2026-05-17 — Plan 01-01 complete (package.json, plugin.json, cooking.json created)
+Phase: 2 of 4 (Bundled Themes + Config)
+Plan: 0 of ? in current phase
+Status: Ready to plan
+Last activity: 2026-05-17 — Phase 1 complete. postinstall.js works, cooking verbs confirmed. Advancing to Phase 2.
 
-Progress: [█░░░░░░░░░] 10%
+Progress: [██░░░░░░░░] 25%
 
 ## Performance Metrics
 
@@ -52,9 +52,9 @@ None yet.
 
 ### Blockers/Concerns
 
-- Phase 1: spinnerVerbs activation latency unknown (immediate vs. requires session restart) — confirm before writing slash command confirmation message
+- Phase 1: spinnerVerbs requires new session to take effect (RESOLVED — confirmed by user in checkpoint)
 - Phase 1: Minimum Claude Code version for spinnerVerbs not yet pinned — identify from changelog before publish
-- Phase 1: Empty verbs array behavior unknown — add guard in postinstall.js and set-theme.js
+- Phase 1: Empty verbs array guard implemented in postinstall.js (RESOLVED — exits with code 1 if empty)
 
 ## Deferred Items
 
@@ -65,5 +65,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-05-17
-Stopped at: Session resumed — both Phase 1 plans exist and are ready to execute
+Stopped at: Phase 1 closed, advancing to Phase 2 planning.
 Resume file: None

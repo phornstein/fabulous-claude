@@ -73,7 +73,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Scaffold + Postinstall | 2/2 | PLANNED | 2026-05-17 |
+| 1. Scaffold + Postinstall | 2/2 | Complete | 2026-05-17 |
 | 2. Bundled Themes + Config | 0/? | Not started | - |
 | 3. Slash Commands | 0/? | Not started | - |
 | 4. Polish + Publish | 0/? | Not started | - |
