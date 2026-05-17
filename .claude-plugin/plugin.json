@@ -1,0 +1,9 @@
+{
+  "name": "fabulous-claude",
+  "description": "Replace Claude's thinking spinner words with themed word sets (cooking, space, fantasy)",
+  "version": "0.1.0",
+  "author": {
+    "name": "Parker Hornstein",
+    "email": "parker.hornstein@gmail.com"
+  }
+}
