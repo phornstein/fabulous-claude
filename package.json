@@ -1,12 +1,13 @@
 {
   "name": "fabulous-claude",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Replace Claude's thinking spinner words with themed word sets",
   "license": "MIT",
   "author": "Parker Hornstein <parker.hornstein@gmail.com>",
+  "keywords": ["claude-code", "plugin", "spinner", "themes"],
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/fabulous-claude"
+    "url": "https://github.com/phornstein/fabulous-claude"
   },
   "engines": {
     "node": ">=18"
