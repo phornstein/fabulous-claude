@@ -9,7 +9,7 @@ const { homedir } = require('os');
 const { randomBytes } = require('crypto');
 
 const PLUGIN_NAME = 'fabulous-claude';
-const DEFAULT_THEME = 'cooking';
+const DEFAULT_THEME = 'ranger';
 
 function log(msg) {
   process.stdout.write('[' + PLUGIN_NAME + '] ' + msg + '\n');
