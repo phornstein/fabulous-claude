@@ -75,11 +75,19 @@ Plans:
 **Depends on**: Phase 3
 **Requirements**: DIST-01, DIST-02, DOCS-01
 **Success Criteria** (what must be TRUE):
-  1. `npm pack --dry-run` confirms scripts/, themes/, skills/, and .claude-plugin/ are all included in the tarball
+  1. `npm pack --dry-run` confirms scripts/, themes/, commands/, and .claude-plugin/ are all included in the tarball (note: no skills/ directory)
   2. `npm install -g fabulous-claude` from npm registry installs the package and triggers postinstall correctly
   3. `claude plugin install fabulous-claude` installs the plugin and slash commands are available in Claude Code
   4. README documents one-command install, custom theme config format, and slash command usage — readable in under 5 minutes
-**Plans**: TBD
+**Plans**: 2 plans in 2 waves
+
+Plans:
+
+**Wave 1**
+- [ ] 04-01-PLAN.md — Bump version to 1.0.0, fix package metadata, write README.md (Wave 1)
+
+**Wave 2** *(blocked on Wave 1 completion)*
+- [ ] 04-02-PLAN.md — npm pack gate, npm publish, post-publish end-to-end verification (Wave 2)
 
 ## Progress
 
@@ -91,4 +99,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Scaffold + Postinstall | 2/2 | Complete | 2026-05-17 |
 | 2. Bundled Themes + Config | 2/2 | Complete | 2026-05-17 |
 | 3. Slash Commands | 1/1 | Complete | 2026-05-17 |
-| 4. Polish + Publish | 0/? | Not started | - |
+| 4. Polish + Publish | 0/2 | Not started | - |
